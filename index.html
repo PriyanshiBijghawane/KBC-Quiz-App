@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>KBC Quiz App</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="app">
+    <div class="quiz-container">
+      <h1>KBC Quiz</h1>
+      <div id="timer">Time Left: 30s</div>
+      <div id="question-box">
+        <p id="question-text">Loading...</p>
+        <div class="options" id="options-container"></div>
+      </div>
+      <button id="next-btn">Next Question</button>
+      <button id="restart-btn">Restart Quiz</button>
+    </div>
+
+    <div class="ladder">
+      <h2>Prize Ladder 💰</h2>
+      <ul id="ladder-list"></ul>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,103 @@
+body {
+  font-family: Arial, sans-serif;
+  background: linear-gradient(to right, #232526, #414345);
+  color: white;
+  margin: 0;
+}
+
+.app {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  gap: 40px;
+  padding: 40px;
+}
+
+.quiz-container {
+  background: #111;
+  padding: 30px;
+  border-radius: 10px;
+  width: 400px;
+  text-align: center;
+  box-shadow: 0 0 10px #00ffcc;
+}
+
+.ladder {
+  background: #1a1a1a;
+  padding: 20px;
+  border-radius: 10px;
+  height: fit-content;
+  box-shadow: 0 0 10px #ffd700;
+}
+
+h1 {
+  color: #ffd700;
+}
+
+#timer {
+  background-color: #333;
+  padding: 10px;
+  border-radius: 8px;
+  margin-bottom: 15px;
+  font-weight: bold;
+  font-size: 18px;
+}
+
+.options {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+  margin: 20px 0;
+}
+
+button {
+  padding: 10px;
+  border: none;
+  border-radius: 8px;
+  font-size: 16px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.options button {
+  background-color: #333;
+  color: white;
+}
+
+.options button:hover {
+  background-color: #555;
+}
+
+.options button.correct {
+  background-color: green;
+}
+
+.options button.wrong {
+  background-color: red;
+}
+
+#next-btn, #restart-btn {
+  background-color: #00bcd4;
+  color: white;
+  margin: 5px;
+  display: none;
+}
+
+.ladder ul {
+  list-style: none;
+  padding: 0;
+}
+
+.ladder li {
+  background: #222;
+  padding: 10px;
+  margin-bottom: 5px;
+  border-radius: 6px;
+  transition: background 0.3s ease;
+}
+
+.ladder li.active {
+  background-color: #ffd700;
+  color: black;
+  font-weight: bold;
+}
